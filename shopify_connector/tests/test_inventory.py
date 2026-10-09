@@ -5,8 +5,8 @@ from uuid import UUID
 from odoo import Command, fields
 from odoo.tests.common import TransactionCase
 
-from odoo.addons.queue_job.exception import RetryableJobError
-from odoo.addons.queue_job.job import Job
+from odoo.addons.integration_queue_job.exception import RetryableJobError
+from odoo.addons.integration_queue_job.job import Job
 from odoo.addons.shopify_connector.lib.client import ShopifyUserError
 
 

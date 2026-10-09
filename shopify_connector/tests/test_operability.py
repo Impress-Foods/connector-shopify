@@ -2,7 +2,7 @@ from unittest.mock import Mock, patch
 
 from odoo.tests.common import TransactionCase
 
-from odoo.addons.queue_job.job import Job
+from odoo.addons.integration_queue_job.job import Job
 
 from ..models.instance import REQUIRED_WEBHOOK_TOPICS
 from ..wizards.onboarding import REQUIRED_ADMIN_SCOPES
